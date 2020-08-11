@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 
 
-## **`stocks`**
+## **`assets`**
 
 | **column name** | **data type** | **details** |
 |:-----------------|:---------------:|:-------------|
@@ -36,13 +36,13 @@
 |:-----------------|:---------------:|:-------------|
 | `id`            | integer       | not null, primary key |
 | `watcher_id`    | integer       | not null, indexed, foreign key |
-| `stock_id`      | integer       | not null, indexed, foreign key |
+| `asset_id`      | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null |
 | `updated_at`    | datetime      | not null |
 
 * `watcher_id` references `users`
-* `stock_id` references `stocks`
-* index on `[:watcher_id, :stock_id], unique: true`
+* `asset_id` references `assets`
+* index on `[:watcher_id, :asset_id], unique: true`
 
 ## **`holdings`**
 
@@ -50,12 +50,12 @@
 |:-----------------|:---------------:|:-------------|
 | `id`            | integer       | not null, primary key |
 | `owner_id`      | integer       | not null, indexed, foreign key |
-| `stock_id`      | integer       | not null, indexed, foreign key |
+| `asset_id`      | integer       | not null, indexed, foreign key |
 | `quantity`      | integer       | not null |
 | `purchase_price` (in cents)     | integer       | not null |
 | `created_at`    | datetime      | not null |
 | `updated_at`    | datetime      | not null |
 
 * `owner_id` references `users`
-* `stock_id` references `stocks`
-* index on `[:owner_id, :stock_id], unique: true`
+* `asset_id` references `assets`
+* index on `[:owner_id, :asset_id], unique: true`
