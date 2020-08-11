@@ -10,19 +10,19 @@ RobinGood, a Robinhood clone, is a stock brokerage application that allows users
 * Users can use a demo login to try the site without making an account
 * Users can't use the site without logging in, just home page
 
-### 3. Dashboard + Portfolio (8/20/20, 3 days)
-* Users can see how the value of their portfolio has changed over time
-* Users can view a list of the stocks they own, and click on links to stock detail pages
-* Users can click on links to major recent news stories
-
-### 4. Asset/Stock Detail (8/24/20, 2 days)
+### 3. Asset/Stock Detail (8/20/20, 2 days)
 * Users can observe how an asset's price has changed over time
 * Users can see a short paragraph description of an asset
 * Users can see additional information about an asset
 
-### 5. Watch List (8/26/20, 1 day)
+### 4. Watch List (8/23/20, 1 day)
 * Users can watch assets
 * Users can see a list of all watched assets and their prices on their portfolio page
+
+### 5. Dashboard + Portfolio (8/24/20, 3 days)
+* Users can see how the value of their portfolio has changed over time
+* Users can view a list of the stocks they own, and click on links to stock detail pages
+* Users can click on links to major recent news stories
 
 ### 6. Asset/Stock Search (8/27/20, 1.5 days)
 * Users can search for assets by company name or by ticker symbol
