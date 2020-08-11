@@ -1,0 +1,30 @@
+# MVP List
+
+RobinGood, a Robinhood clone, is a stock brokerage application that allows users to simulate buying and selling stocks.
+
+
+### 1. Hosting on Heroku (08/17/20, 1 day)
+
+### 2. Sign up and Login with User Auth, plus demo login 
+* Users can sign up, sign in, and log out
+* Users can use a demo login to try the site without making an account
+* Users can't use the site without logging in, just home page
+
+### 3. Dashboard + Portfolio
+* Users can see how the value of their portfolio has changed over time
+* Users can view a list of the stocks they own, and click on links to stock detail pages
+* Users can click on links to major recent news stories
+
+### 4. Asset/Stock Detail
+* Users can observe how an asset's price has changed over time
+* Users can see a short paragraph description of an asset
+* Users can see additional information about an asset
+
+### 5. Watch List
+* Users can watch assets
+* Users can see a list of all watched assets and their prices on their portfolio page
+
+### 6. Asset/Stock Search
+* Users can search for assets by company name or by ticker symbol
+
+### 7. Production README
