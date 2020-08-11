@@ -20,11 +20,11 @@ RobinGood, a Robinhood clone, is a stock brokerage application that allows users
 * Users can see a short paragraph description of an asset
 * Users can see additional information about an asset
 
-### 5. Watch List (
+### 5. Watch List (8/26/20, 1 day)
 * Users can watch assets
 * Users can see a list of all watched assets and their prices on their portfolio page
 
-### 6. Asset/Stock Search
+### 6. Asset/Stock Search (8/27/20, 1.5 days)
 * Users can search for assets by company name or by ticker symbol
 
-### 7. Production README
+### 7. Production README (8/28/20, 0.5 days)
