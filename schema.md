@@ -23,7 +23,6 @@
 | `id`            | integer       | not null, primary key |
 | `company_name`  | string        | not null, unique, indexed |
 | `ticker_symbol` | string        | not null, unique, indexed |
-| `recent_price` (in cents) | integer |  | 
 | `created_at`    | datetime      | not null |
 | `updated_at`    | datetime      | not null |
 
