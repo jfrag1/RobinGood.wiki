@@ -44,3 +44,6 @@
 * `asset_id` references `assets`
 * index on `[:owner_id, :asset_id], unique: true`
 * entries with a quantity of 0 indicate that the asset is being watched, not owned
+
+
+_Eventually I may add a transaction history table. This would allow me to get a "snapshot" of what a user's portfolio looked like on any given day, allowing me to construct an accurate graph._
