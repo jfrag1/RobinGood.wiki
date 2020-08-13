@@ -29,32 +29,18 @@
 * index on `company_name, unique: true`
 * index on `ticker_symbol, unique: true`
 
-## **`watches`**
-
-| **column name** | **data type** | **details** |
-|:-----------------|:---------------:|:-------------|
-| `id`            | integer       | not null, primary key |
-| `watcher_id`    | integer       | not null, indexed, foreign key |
-| `asset_id`      | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null |
-| `updated_at`    | datetime      | not null |
-
-* `watcher_id` references `users`
-* `asset_id` references `assets`
-* index on `[:watcher_id, :asset_id], unique: true`
-
 ## **`holdings`**
 
 | **column name** | **data type** | **details** |
 |:-----------------|:---------------:|:-------------|
 | `id`            | integer       | not null, primary key |
-| `owner_id`      | integer       | not null, indexed, foreign key |
+| `user_id`      | integer       | not null, indexed, foreign key |
 | `asset_id`      | integer       | not null, indexed, foreign key |
 | `quantity`      | integer       | not null |
-| `purchase_price` (in cents)     | integer       | not null |
 | `created_at`    | datetime      | not null |
 | `updated_at`    | datetime      | not null |
 
-* `owner_id` references `users`
+* `user_id` references `users`
 * `asset_id` references `assets`
 * index on `[:owner_id, :asset_id], unique: true`
+* entries with a quantity of 0 indicate that the asset is being watched, not owned
