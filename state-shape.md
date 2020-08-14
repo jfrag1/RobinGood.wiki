@@ -22,16 +22,19 @@
       }
     },
     holdings: {
-      [
-        {
-          assetId: 1,
-          quantity: 3
-        },
-        {
-          assetId: 3,
-          quantity: 10
-        }
-      ]
+      1: {
+        assetId: 1,
+        quantity: 3
+      },
+      2: {
+        assetId: 3,
+        quantity: 10
+      }
+    },
+    watches: {
+      1: {
+        assetId: 2
+      }
     }
   },
   session: {
@@ -39,12 +42,13 @@
       id: 1,
       username: "jfrag1",
       buyingPower: 1000000,
-      watchedAssetIds: [1, 2]
     }
   },
   errors: {
-    login: ["Incorrent username or password"],
-    signup: ["Password is too short"],
+    session: [
+      "Incorrect username or password",
+      "Password is too short"
+    ]
     purchaseForm: ["You don't have enough buying power for that"]
   }
 }
