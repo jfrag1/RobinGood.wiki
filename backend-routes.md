@@ -13,14 +13,11 @@
 * `DELETE /api/session` - log out
 
 ### `assets`
-* `GET /api/assets` - returns relevant assets
+* `GET /api/users/:user_id/assets` - returns a user's watched/owned assets
+* `GET /api/assets` - returns assets based on search bar query
 * `GET /api/assets/:id` - returns an asset
 
-### `watches`
-* `POST /api/users/:user_id/watches` - watch an asset
-* `DELETE /api/watches/:id` - unwatch an asset
-
 ### `holdings`
-* `POST /api/users/:user_id/holdings` - purchase an asset
-* `UPDATE /api/holdings/:id` - purchase more of an asset or sell some of an asset
-* `DELETE /api/holdings/:id` - sell all of an asset
+* `POST /api/holdings` - purchase/watch an asset
+* `PATCH /api/holdings/:id` - purchase/sell an already watched/owned asset
+* `DELETE /api/holdings/:id` - unwatch an asset
