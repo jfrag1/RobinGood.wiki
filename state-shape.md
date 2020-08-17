@@ -48,7 +48,7 @@
     session: [
       "Incorrect username or password",
       "Password is too short"
-    ]
+    ],
     purchaseForm: ["You don't have enough buying power for that"]
   }
 }
