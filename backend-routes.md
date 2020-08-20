@@ -7,6 +7,7 @@
 
 ### `users`
 * `POST /api/users` - sign up
+* `PATCH /api/users/:userId` - change buying power when assets are bought/sold
 
 ### `session`
 * `POST /api/session` - log in
