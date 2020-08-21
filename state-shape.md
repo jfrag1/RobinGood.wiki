@@ -35,7 +35,16 @@
       1: {
         assetId: 2
       }
-    }
+    },
+    news: [
+      {
+        headline: "...",
+        source: "NYTimes",
+        url: "nytimes.com",
+        image: "image_url"
+        datetime: "123455"
+      }
+    ]
   },
   session: {
     currentUser: {
