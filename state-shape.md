@@ -6,7 +6,7 @@
         id: 2,
         tickerSymbol: "AAPL",
         companyName: "Apple",
-        recentPrice: 44029
+        recentPrice: 44029,
         holdingId: 3
       }
     },
@@ -15,7 +15,7 @@
         id: 1,
         tickerSymbol: "AMZN",
         companyName: "Amazon",
-        recentPrice: 309400
+        recentPrice: 309400,
         holdingId: 1,
         quantity: 3
       },
@@ -42,7 +42,7 @@
     currentUser: {
       id: 1,
       username: "jfrag1",
-      buyingPower: 1000000,
+      buyingPower: 1000000
     }
   },
   errors: {
