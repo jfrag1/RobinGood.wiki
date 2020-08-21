@@ -1,41 +1,33 @@
 ```javascript
 {
   entities: {
-    assets: {
-      1: {
-        id: 1,
-        tickerSymbol: "AMZN",
-        companyName: "Amazon",
-        recentPrice: 309400
-      },
+    watchedAssets: {
       2: {
         id: 2,
         tickerSymbol: "AAPL",
         companyName: "Apple",
         recentPrice: 44029
+        holdingId: 3
+      }
+    },
+    ownedAssets: {
+      1: {
+        id: 1,
+        tickerSymbol: "AMZN",
+        companyName: "Amazon",
+        recentPrice: 309400
+        holdingId: 1,
+        quantity: 3
       },
       3: {
         id: 3,
         tickerSymbol: "TWTR",
         companyName: "Twitter",
-        recentPrice: 3740
-      }
-    },
-    holdings: {
-      1: {
-        assetId: 1,
-        quantity: 3
-      },
-      2: {
-        assetId: 3,
+        recentPrice: 3740,
+        holdingId: 2,
         quantity: 10
-      }
-    },
-    watches: {
-      3: {
-        assetId: 2
-      }
-    },
+      }  
+    }
     news: [
       {
         headline: "...",
