@@ -27,7 +27,7 @@
         holdingId: 2,
         quantity: 10
       }  
-    }
+    },
     news: [
       {
         headline: "...",
