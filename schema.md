@@ -24,6 +24,7 @@
 | `company_name`  | string        | not null, unique, indexed |
 | `ticker_symbol` | string        | not null, unique, indexed |
 | `recent_price` (in cents) | integer |  |
+| `percent_change` | decimal      | precision: 4, scale: 2 |
 | `created_at`    | datetime      | not null |
 | `updated_at`    | datetime      | not null |
 
