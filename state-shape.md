@@ -2,28 +2,31 @@
 {
   entities: {
     watchedAssets: {
-      2: {
+      "AAPL": {
         id: 2,
         tickerSymbol: "AAPL",
         companyName: "Apple",
         recentPrice: 44029,
+        percentChange: 1.23,
         holdingId: 3
       }
     },
     ownedAssets: {
-      1: {
+      "AMZN": {
         id: 1,
         tickerSymbol: "AMZN",
         companyName: "Amazon",
         recentPrice: 309400,
+        percentChange: -2.74,
         holdingId: 1,
         quantity: 3
       },
-      3: {
+      "TWTR": {
         id: 3,
         tickerSymbol: "TWTR",
         companyName: "Twitter",
         recentPrice: 3740,
+        percentChange: 3.91,
         holdingId: 2,
         quantity: 10
       }  
@@ -50,7 +53,7 @@
       "Incorrect username or password",
       "Password is too short"
     ],
-    purchaseForm: ["You don't have enough buying power for that"]
+    purchase: ["You don't have enough buying power for that"]
   }
 }
 ```
