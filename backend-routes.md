@@ -15,7 +15,7 @@
 
 ### `assets`
 * `GET /api/assets` - returns assets based on search bar query
-* `GET /api/assets/:id` - returns an asset
+* `GET /api/assets/:ticker` - returns an asset from ticker symbol
 * `PATCH /api/assets/:id` - update asset's recent price
 
 ### `holdings`
